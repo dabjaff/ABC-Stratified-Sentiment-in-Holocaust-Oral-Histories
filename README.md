@@ -79,4 +79,4 @@ Daban Q. Jaff. 2026. *ABC-Stratified Sentiment in Holocaust Oral Histories*. Pre
 
 ## The LREC link
 
-[[https://arxiv.org/abs/2603.28913](https://aclanthology.org/2026.htres-2.4/)](https://aclanthology.org/2026.htres-2.4/)
+(https://aclanthology.org/2026.htres-2.4/)
